@@ -5,8 +5,8 @@
 A fully autonomous two-wheel self-balancing robot designed and built from scratch, integrating mechanical design, embedded electronics, cascaded control, and autonomous path planning.
 
 <table align="center"><tr>
-  <td><img src="media/robot.jpg" width="350" alt="Autonomous Segway Robot"/></td>
-  <td><img src="media/demo.gif" width="350" alt="Robot balancing demo"/></td>
+  <td><img src="media/robot.jpg" height="400" alt="Autonomous Segway Robot"/></td>
+  <td><img src="media/demo.gif" height="400" alt="Robot balancing demo"/></td>
 </tr></table>
 
 ---
